@@ -45,7 +45,7 @@ Es können bereits erfasste, also bestehende Kontaktpersonen zugeordnet oder neu
 
 Ohne den Kontakttyp lässt sich der Vorgang nicht abschließen.
 
-Der Vorgang muss für jede Kontaktperson wiederholt werden. Eine neu erstellte Kontaktperson wird analog zu einer Person erstellt und auch so in CoVe gespeichert.
+Der Vorgang muss für jede Kontaktperson wiederholt werden. Eine neu erstellte Kontaktperson wird analog zu einer Person erstellt und auch so in COVe gespeichert.
 
 ⚠ Wenn Sie die Kontaktperson speicher, bleibt diese in der Datenbank, auch wenn die Index-Person nicht gespeichert wird.
 
@@ -67,13 +67,13 @@ Auf der Seite "Personen suchen" können Personen nach Namen und Vornamen sowie n
 
 ## Person bearbeiten
 
-Um eine in CoVe bereits erfasste Person zu bearbeiten, muss die Person zuerst gesucht werden. Hat man sie im Suchergebnis gefunden, wählt man an der Person den Bearbeiten-Knopf. Danach öffnet sich eine Seite "Person bearbeiten", die sich gleich verhält wie die Seite "Person erstellen".
+Um eine in COVe bereits erfasste Person zu bearbeiten, muss die Person zuerst gesucht werden. Hat man sie im Suchergebnis gefunden, wählt man an der Person den Bearbeiten-Knopf. Danach öffnet sich eine Seite "Person bearbeiten", die sich gleich verhält wie die Seite "Person erstellen".
 
 <br>
 
 ## Person löschen
 
-Um eine in CoVe bereits erfasste Person zu bearbeiten, muss die Person zuerst gesucht werden. Haben Sie die Person im Suchergebnis gefunden, wählen Sie an der Person den Löschen-Knopf. 
+Um eine in COVe bereits erfasste Person zu bearbeiten, muss die Person zuerst gesucht werden. Haben Sie die Person im Suchergebnis gefunden, wählen Sie an der Person den Löschen-Knopf. 
 
 Personen werden nicht gelöscht, solange Kontaktpersonen gespeichert sind. Sie müssen zuerst alle Kontaktpersonen löschen.
 
